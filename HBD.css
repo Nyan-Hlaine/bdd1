@@ -1,0 +1,67 @@
+h1
+{   margin: -20px;
+    background-image: url(hbd5.jpg);
+    text-align: center;
+    font-size: 50px;
+    font-weight: 150px;
+    font-style: oblique;
+    color: red;
+}
+.p{
+    font-size: 20px;
+    color: brown;
+    font-style: oblique;
+    font-weight: bolder;
+    border: 20px;
+}
+.bt{
+    border-radius: 15px;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    size: 30px;
+    margin: 13px 10px 15px;
+    border-radius: 14px;
+    padding: 5px 8px 5px;
+    border-style: none;
+    background-color: green;
+    border-color: black;
+    color: antiquewhite;
+}
+.d{
+    background-image: url(cat.jpg);
+    text-align: center;
+    margin: 0 auto;
+    width: 400px ;
+    height: 400px;
+    margin-top: 60px;
+    border-radius: 20px;
+    border-style: solid; 
+}   
+.t{
+    margin: 13px 10px 15px;
+    border-radius: 14px;
+    padding: 5px 8px 5px;
+    border-style: double;
+}
+.pw{
+    margin: 13px 10px 15px;
+    border-radius: 14px;
+    padding: 5px 8px 5px;
+    border-style: double;
+}
+body{
+    background-image: url(hbd11.jpg);
+    background-size: 500px;
+}
+.bt:hover{
+    background-color: blue;
+    font-size: 20px;
+}
+.f
+{
+    font-size: 20px;
+    color: black;
+    font-style: dotted;
+    font-weight: 400px;
+}
